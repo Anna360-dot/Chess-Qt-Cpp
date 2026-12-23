@@ -1,0 +1,56 @@
+﻿file,original_line,updated_line,original_comment,updated_comment
+app/ChessSquareButton.cpp,33,33,// namespace,// Ananun namespace-i avart
+app/ChessSquareButton.h,9,9,"// Paints an individual chess square, including the piece, legal-move dots,","// Nkarum e taxtaki arandzin vandaky, qary ev tuylatrvogh qayleri ketery,"
+app/ChessSquareButton.h,10,10,"// selection, check warnings, and last-move highlighting.","// yntrvats vandaky, shakhi zghushacumy ev verjin qayli yndgcumy."
+app/GameOverBackdrop.cpp,20,20,// About 30 frames per second.,// Mek vayrkyanum mot 30 kadr e tarmacvum.
+app/GameOverBackdrop.cpp,44,44,"// Confetti falls near the left and right edges, keeping the text readable.","// Konfetin ynknum e dzax ev aj ezrerov, vorpeszi texty hesht kardacvi."
+app/GameOverBackdrop.cpp,77,77,// Subtle chess-themed background shapes.,// Shakhmatayin temayov namr fonayin patkerner.
+app/GameOverBackdrop.h,8,8,// Draws the end-of-game background and optional falling victory confetti.,// Nkarum e xaghi avarti fony ev haghtanaki depqum ynkogh konfetin.
+app/GameOverBackdrop.h,9,9,// Animation is disabled for defeats and draws; no external assets are needed.,"// Partutyan ev voch-vokii depqum animacian anjatvac e, artqin patkerner petq chen."
+app/main_qt.cpp,395,396,"// Intro, Legends, Profile, Menu, Game, Library, Online Lobby.","// Ejeri hertakanutyuny: neratsutyun, legendner, profil, menyu, xagh, gradaran, online spasasrah."
+app/main_qt.cpp,396,397,// Full-page result screen replaces the board at game end.,// Xaghi avartin ardyunqi ejy amboghjov poxarinum e taxtaki ejin.
+app/main_qt.cpp,398,399,// Stop painting confetti when the player navigates away.,// Ejic durs galis konfeti patkerumy dadarecnum enq.
+app/main_qt.cpp,494,495,// Begin with the welcome experience.,// Skzum cucadrum enq voghjuyni ejy.
+app/main_qt.cpp,507,508,// Keep these indices aligned with the Mode combo box items.,// Ays indexnery petq e hamynknen Mode yntracanki tarreri het.
+app/main_qt.cpp,529,530,// A short welcome screen with the user's requested motto and quotations.,// Hamarrrot voghjuyni ej` khosqov ev mejberumnerov.
+app/main_qt.cpp,604,605,"// One full-screen biography per legend: large proportional art on the left,","// Yuraqanchyur shakhmatisti hamar arandzin ej. Dzaxic` chapery pahpanogh mec patker,"
+app/main_qt.cpp,605,606,// readable narrative on the right. No stretched or cropped portraits.,// ajic` hesht kardacvogh patmutyun. Dimankarnery chen dzgvel kam ktrvel.
+app/main_qt.cpp,683,684,// KeepAspectRatio is essential: never call setScaledContents(true).,// KeepAspectRatio-y pahpanum e patkeri hamamasnutyunnery. Aystex setScaledContents(true) chenq ogtagorcum.
+app/main_qt.cpp,1107,1108,// Online lobby is a separate page. A dedicated chess_server process must,// Online spasasrahy arandzin ej e. chess_server gorcyntacy petq e
+app/main_qt.cpp,1108,1109,// already be running. The app never pretends that a room exists without it.,// arden ashxati. Aranc serveri chenq cucadrum kexc xaghayin senyak.
+app/main_qt.cpp,1294,1295,// Clock-only updates must NOT clear a square the player has selected.,// Zhamatsuyci miayn tarmacumy chpetq e maqri xaghacoghi yntrats vandaky.
+app/main_qt.cpp,1302,1303,// PGN reconstructs move history for replay/export; FEN is a fallback.,// PGN-ov verakangnum enq qayleri patmutyuny` krknacucadrman/artahanman hamar. FEN-y pahestayin tarberak e.
+app/main_qt.cpp,1320,1321,"// When both players agree to a rematch, the server sends a fresh","// Erb erku xaghacoghn el hamadzaynum en noric xaghal, server-y uxarkum e nor"
+app/main_qt.cpp,1321,1322,// board and clears the old result. Bring both clients back to play.,// taxtak ev maqrum e nakhkin ardyunqy. Erku xaghacoghnerin veradardznum enq xaghi ej.
+app/main_qt.cpp,1345,1346,// A completed match replaces the entire board screen with a clear result.,// Avartvats xaghic heto taxtaki ejy poxarinvum e ardyunqi parz ekranov.
+app/main_qt.cpp,1346,1347,// The spectator and two-player modes display the winning side instead of,"// Ditordi ev erku xaghacoghi rejimnerum cuyc enq haghtogh koghmyn,"
+app/main_qt.cpp,1347,1348,// claiming that the single registered profile won or lost.,// voch te grancvats miak profili haghtanaky kam partutyuny.
+app/main_qt.cpp,1438,1439,// Do not reopen the end screen when reviewing a completed game.,// Avartvats partian nayelis avarti ekrany noric chenq bacum.
+app/main_qt.cpp,1581,1582,// Tutor plays White vs easy computer.,// Usucanogh rejimum spitaknerov xaghum enq hesht AI-i dem.
+app/main_qt.cpp,1590,1591,// The server alone may reset an online game.,// Online xaghy noric skselu iravunqn uni miayn server-y.
+app/main_qt.cpp,1612,1613,"// These widgets are visually at the bottom and top, respectively.",// Ays tarrery ekranin gtnvum en hamapataskhanabar nerqevum ev verevum.
+app/main_qt.cpp,1860,1885,// Quote characters/newlines are not allowed unescaped in PGN headers.,// PGN vernagrerum mejberman nshanery ev nor toghery petq e ekranavorvel (escape).
+core/ChessAI.h,8,8,"// 1 = easy, 2 = medium, 3 = hard, 4 = expert","// 1 = hesht, 2 = mijin, 3 = bard, 4 = amenabard"
+core/ChessAI.h,10,10,// Easy AI karogh e yntrel tarber qayler,// Hesht AI-n karogh e yntrel tarber qayler
+network/OnlineClient.h,7,7,// Qt socket wrapper used by the GUI; no custom signals or moc required.,// GUI-i hamar Qt socket-i patyan e. Sepakan signal-ner kam moc chen pahandjvum.
+network/OnlineServer.h,17,17,// Authoritative two-player room server; deliberately independent of Qt Widgets.,"// Erku xaghacoghi senyaknery karavarogh glxavor server, vory kaxvats che Qt Widgets-ic."
+network/OnlineServer.h,18,18,"// Protocol: one UTF-8 JSON object per line, maximum 16 KiB per message.","// Protokol` amen toghum mek UTF-8 JSON obyekt, yuraqanchyur haxordagrutyuny` minchev 16 KiB."
+server/main.cpp,10,10,// Default: localhost only. Bind 0.0.0.0 explicitly for LAN / hosted servers.,// Lrayn` miayn localhost. LAN-i kam artqin serveri hamar bacahayt nshanakum enq 0.0.0.0.
+tests/ChessContentTests.cpp,14,14,"// UTF-8 encoding for Armenian characters begins with 0xD4, 0xD5, or 0xD6.","// Hayeren tareri UTF-8 kodavorumy sksvum e 0xD4, 0xD5 kam 0xD6 baiterov."
+tests/ChessEngineTests.cpp,143,143,// e5,// e5 vandak
+tests/ChessEngineTests.cpp,144,144,// d7,// d7 vandak
+tests/ChessEngineTests.cpp,160,160,// e5 blocks rook,// e5-i zinvory pakum e navaki uxutyuny
+tests/ChessEngineTests.cpp,161,161,// d5,// d5 vandak
+tests/ChessEngineTests.cpp,162,162,// d6,// d6 vandak
+tests/ChessEngineTests.cpp,182,182,// a7,// a7 vandak
+tests/ChessEngineTests.cpp,220,220,// attacks f1,// Harvakum e f1 vandaky
+tests/ChessEngineTests.cpp,265,265,// a1,// a1 vandak
+tests/ChessEngineTests.cpp,266,266,// c2,// c2 vandak
+tests/ChessEngineTests.cpp,267,267,// b3,// b3 vandak
+tests/ChessFeatureTests.cpp,50,50,// En passant is stored as an empty target square and removes the side pawn.,"// En passant-i nshanaket vandaky datark e, isk vercnumy heracnum e koxqi zinvory."
+tests/ChessFeatureTests.cpp,60,60,// Claimable and automatic draw clocks.,// Voch-vokii pahandjman ev avtomat haytararman qayleri hashvichneri stugum.
+tests/ChessFeatureTests.cpp,94,94,// Even the easiest engine must recognize a forced mate in one.,// Angam amenahesht AI-n petq e gtni partadir mat mek qaylov.
+tests/ChessNetworkTests.cpp,1,1,"// Qt-enabled end-to-end loopback smoke tests for room creation, moves and rematch.","// Qt-ov irakanacvogh local kapov amboxjakan stugumner` senyaki steghtsum, qayler, krknaxagh."
+tests/ChessNetworkTests.cpp,2,2,// Run with ctest on a machine that has Qt Network installed.,"// Gorcarkel ctest-ov ayn hamakargchum, vortex texadrvats e Qt Network-y."
+tests/ChessNetworkTests.cpp,55,55,// Out of turn: the server must reject White's second move.,// Hertic durs qayl. Server-y petq e merzhi spitakneri erkrord hajordakan qayly.
+tests/ChessNetworkTests.cpp,66,66,// Force a disconnect. The room remains and reconnect uses the private token.,"// Stipoghakan anjatum. Senyaky pahpanvum e, isk noric miacumy ogtagorcum e gaxtni token-y."

@@ -1,0 +1,12 @@
+<RCC>
+ <qresource prefix="/avatars">
+  <file alias="aram.jpg">assets/aram.jpg</file>
+  <file alias="ani.jpg">assets/ani.jpg</file>
+ </qresource>
+ <qresource prefix="/legends">
+  <file alias="aronian.jpg">assets/aronian.jpg</file>
+  <file alias="petrosian.jpg">assets/petrosian.jpg</file>
+  <file alias="kasparov.jpg">assets/kasparov.jpg</file>
+  <file alias="carlsen.jpg">assets/carlsen.jpg</file>
+ </qresource>
+</RCC>

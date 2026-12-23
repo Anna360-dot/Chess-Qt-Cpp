@@ -1,0 +1,15 @@
+# Kompilyaciayi ev texayin mijavayri geracvogh fayler
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeLists.txt.user
+*.user
+*.obj
+*.o
+*.a
+*.exe
+*.dll
+*.pdb
+.ninja_deps
+.ninja_log
